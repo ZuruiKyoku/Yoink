@@ -66,6 +66,15 @@ fun UrlInputSection(
             )
         )
 
+        if (detectedPlatform == Platform.TWITTER && errorMessageRes == null) {
+            Text(
+                text = stringResource(R.string.x_lookup_notice),
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                style = MaterialTheme.typography.bodySmall,
+                modifier = Modifier.padding(top = 6.dp, start = 4.dp)
+            )
+        }
+
         AnimatedVisibility(visible = errorMessageRes != null) {
             Text(
                 text = errorMessageRes?.let { stringResource(it) } ?: "",

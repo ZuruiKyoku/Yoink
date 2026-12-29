@@ -86,6 +86,10 @@ dependencies {
     implementation("io.coil-kt:coil-compose:2.7.0")
     implementation("io.coil-kt:coil-video:2.7.0")
 
+    testImplementation("junit:junit:4.13.2")
+    // Run the extractor against Android's JSON implementation on the JVM.
+    testImplementation("com.vaadin.external.google:android-json:0.0.20131108.vaadin1")
+
     debugImplementation("androidx.compose.ui:ui-tooling")
     debugImplementation("androidx.compose.ui:ui-test-manifest")
 }

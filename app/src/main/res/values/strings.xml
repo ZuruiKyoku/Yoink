@@ -16,6 +16,10 @@
     <string name="error_instagram_unsupported">Instagram isn\'t supported right now.</string>
     <string name="error_no_media">Couldn\'t find any media on that post.</string>
     <string name="error_private_or_deleted">This post looks private, deleted, or otherwise off-limits.</string>
+    <string name="error_x_lookup">Yoink couldn\'t look up this X post. Try again later.</string>
+    <string name="error_x_sign_in">This lookup requires sign-in. Yoink can only download public X media.</string>
+    <string name="error_rate_limited">Too many requests. Wait a few minutes and try again.</string>
+    <string name="x_lookup_notice">Yoink may send the post ID to FxTwitter to find public media.</string>
     <string name="error_network">Network hiccup — check your connection and try again.</string>
     <string name="error_unknown">Something went sideways. Try again in a bit.</string>
     <string name="toast_nabbed">Nabbed! Added to the nest.</string>

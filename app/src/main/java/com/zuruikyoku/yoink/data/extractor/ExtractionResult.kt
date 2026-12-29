@@ -3,6 +3,9 @@ package com.zuruikyoku.yoink.data.extractor
 enum class ExtractionError {
     INVALID_URL,
     NOT_FOUND_OR_PRIVATE,
+    X_LOOKUP_FAILED,
+    X_SIGN_IN_REQUIRED,
+    RATE_LIMITED,
     NO_MEDIA_FOUND,
     NETWORK_ERROR,
     UNSUPPORTED,

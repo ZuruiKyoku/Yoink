@@ -253,6 +253,9 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     private fun errorMessageFor(reason: ExtractionError): Int = when (reason) {
         ExtractionError.INVALID_URL -> R.string.error_invalid_url
         ExtractionError.NOT_FOUND_OR_PRIVATE -> R.string.error_private_or_deleted
+        ExtractionError.X_LOOKUP_FAILED -> R.string.error_x_lookup
+        ExtractionError.X_SIGN_IN_REQUIRED -> R.string.error_x_sign_in
+        ExtractionError.RATE_LIMITED -> R.string.error_rate_limited
         ExtractionError.NO_MEDIA_FOUND -> R.string.error_no_media
         ExtractionError.NETWORK_ERROR -> R.string.error_network
         ExtractionError.UNSUPPORTED, ExtractionError.UNKNOWN -> R.string.error_unknown
